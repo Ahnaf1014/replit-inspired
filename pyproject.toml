@@ -1,0 +1,6 @@
+[project]
+name = "replit-inspired"
+version = "0.1.0"
+description = "Replit-inspired platform built with production principles"
+requires-python = ">=3.10"
+ 
